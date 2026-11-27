@@ -3333,11 +3333,27 @@
       "name": "Film roll",
       "category": "collage",
       "tier": "pro",
-      "checksum": "2a20091809430e2a",
+      "checksum": "ba79a77130a4c7e5",
       "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-roll/thumb.webp",
       "preview": "",
       "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-roll/background.jpg",
-      "slots": [],
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.164, 0.2943, 0.5814, 0.1824],
+          "rotation": 0.1396
+        },
+        {
+          "index": 1,
+          "rect": [0.1, 0.5047, 0.5814, 0.1824],
+          "rotation": 0.1396
+        },
+        {
+          "index": 2,
+          "rect": [0.0359, 0.7151, 0.5814, 0.1824],
+          "rotation": 0.1396
+        }
+      ],
       "elements": [
         {
           "kind": "text",
