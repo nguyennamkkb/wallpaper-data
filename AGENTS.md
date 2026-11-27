@@ -73,3 +73,23 @@ WP_REFS=0 python3 gen_wallpapers_all.py wp-17-watercolor wp-19-terrazzo-confetti
    ```
 
 Ảnh cuối = PNG trong suốt, đã trim, dùng trực tiếp (đưa vào Figma / chuyển WebP cho repo).
+
+## Templates
+
+Template remote cho app iPhone: `data/template.json` + `image/templates/…` (URL tuyệt đối, base
+`https://wallpaper-data.nguyennam-kkb.workers.dev/image`).
+
+Thêm template mới:
+1. Export từ Figma vào `out/template-figma/`: `background/tmp-bg-tpl-NN@3x.jpg` (1290×2796, không ảnh/sticker/chữ),
+   `thumb/tmp-thumb-tpl-NN@2x.jpg` (860×1864, có ảnh mẫu), `sticker/sticker-<name>@4x.png`, và mục `NN` trong `figma-draft.json`.
+2. Thêm dòng `n, id, name, category, tier` vào `templates.config.json` (`category`: polaroid|collage|seasonal; `tier`: free|pro).
+3. `python3 publish_templates.py` (`--dry-run` để xem trước; chạy lại lần 2 phải báo "no changes").
+   Sinh `image/templates/<id>/background.jpg` (q88 progressive), `thumb.webp` (q85), `image/templates/stickers/<name>.webp`
+   (400×400 alpha, chỉ sticker được dùng) và `data/template.json`.
+4. `python3 check_templates.py` — exit 1 nếu có lỗi; phải in OK cho mọi template.
+5. Commit (kèm ảnh). Không sửa tay `data/template.json`.
+
+Trường manifest: `version`; mỗi template có `id` (`tpl-…`), `name`, `category`, `tier`, `checksum` (16 hex đầu của
+sha256 background+thumb+slots/elements), `thumbnail`, `preview` (để trống), `background`, `slots[{index, rect[x,y,w,h], rotation}]`,
+`elements[]` (`kind` text: `text, textStyle` handwritten|script, `textAlign, textColor, center[x,y], scale, rotation, order`;
+`kind` sticker: `stickerRef, center, scale, rotation, order`). Toạ độ là tỉ lệ khung 430×932, rotation radian chiều kim đồng hồ dương.

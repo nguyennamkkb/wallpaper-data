@@ -1,0 +1,707 @@
+{
+  "version": "template-1",
+  "templates": [
+    {
+      "id": "tpl-golden-hour",
+      "name": "Golden hour",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "cc16746fa5e891d2",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-golden-hour/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-golden-hour/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0854, 0.2906, 0.3953, 0.1996],
+          "rotation": 0.1222
+        },
+        {
+          "index": 1,
+          "rect": [0.4991, 0.3233, 0.3953, 0.1996],
+          "rotation": -0.0873
+        },
+        {
+          "index": 2,
+          "rect": [0.2706, 0.5185, 0.3953, 0.1996],
+          "rotation": 0.0349
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "golden hour",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4326, 0.8004],
+          "scale": 1.0909,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/sun.webp",
+          "center": [0.8486, 0.3024],
+          "scale": 0.6,
+          "rotation": 0.1745,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.8887, 0.7932],
+          "scale": 0.4465,
+          "rotation": -0.1396,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-cafe-morning",
+      "name": "Café morning",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "4949a2f141a156c1",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-cafe-morning/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-cafe-morning/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0749, 0.2905, 0.4186, 0.2103],
+          "rotation": 0.0698
+        },
+        {
+          "index": 1,
+          "rect": [0.5245, 0.4663, 0.4186, 0.2103],
+          "rotation": -0.0524
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "slow coffee",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3837, 0.8407],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/coffee.webp",
+          "center": [0.8152, 0.2971],
+          "scale": 0.6419,
+          "rotation": -0.1047,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/croissant.webp",
+          "center": [0.805, 0.7912],
+          "scale": 0.586,
+          "rotation": -0.1047,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-seaside",
+      "name": "Seaside",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "f3fdfe013e5ef29b",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-seaside/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-seaside/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.2682, 0.8605, 0.2897],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.0698, 0.5794, 0.4093, 0.1888],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5209, 0.5794, 0.4093, 0.1888],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "seaside",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3837, 0.8273],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/whale.webp",
+          "center": [0.7987, 0.3022],
+          "scale": 0.614,
+          "rotation": 0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/puffer.webp",
+          "center": [0.8697, 0.8279],
+          "scale": 0.5581,
+          "rotation": -0.1047,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-night-drive",
+      "name": "Night drive",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "f06af8fe5bf0552b",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-night-drive/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-night-drive/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.2682, 0.8605, 0.2575],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.0698, 0.5472, 0.4093, 0.2103],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5209, 0.5472, 0.4093, 0.2103],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "night drive",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.6047, 0.8112],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.8127, 0.3022],
+          "scale": 0.614,
+          "rotation": 0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/shooting.webp",
+          "center": [0.1836, 0.8429],
+          "scale": 0.6698,
+          "rotation": 0.1745,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-nine",
+      "name": "Nine",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "72183f140d5dfda9",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-nine/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-nine/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0605, 0.2682, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3628, 0.2682, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6651, 0.2682, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.0605, 0.4077, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.3628, 0.4077, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.6651, 0.4077, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.0605, 0.5472, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3628, 0.5472, 0.2744, 0.1266],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.6651, 0.5472, 0.2744, 0.1266],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "nine",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3837, 0.7806],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-spring-issue",
+      "name": "Spring issue",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "ea77469fcbe0ed24",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spring-issue/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spring-issue/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.2682, 0.8605, 0.2575],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.0698, 0.5472, 0.414, 0.191],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5163, 0.5472, 0.414, 0.191],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "spring issue",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3837, 0.7897],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8573, 0.2855],
+          "scale": 0.586,
+          "rotation": -0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-paper-scraps",
+      "name": "Paper scraps",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "4096331e9de9bf91",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-paper-scraps/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-paper-scraps/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0371, 0.3028, 0.3721, 0.1845],
+          "rotation": 0.1745
+        },
+        {
+          "index": 1,
+          "rect": [0.5267, 0.3139, 0.3721, 0.1845],
+          "rotation": -0.1396
+        },
+        {
+          "index": 2,
+          "rect": [0.2159, 0.565, 0.3721, 0.1845],
+          "rotation": 0.0524
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "paper scraps",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3698, 0.8246],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/camera.webp",
+          "center": [0.8467, 0.8312],
+          "scale": 0.586,
+          "rotation": 0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-duo",
+      "name": "Duo",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "ac11c64cbdc7e6ac",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-duo/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-duo/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0791, 0.2682, 0.414, 0.4506],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.507, 0.2682, 0.414, 0.4506],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "duo",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3023, 0.7752],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/rainbow.webp",
+          "center": [0.8115, 0.8159],
+          "scale": 0.7674,
+          "rotation": 0.1047,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-tet-sum-vay",
+      "name": "Tết sum vầy",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "cc266a38278b387c",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-tet-sum-vay/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-tet-sum-vay/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0621, 0.2869, 0.3953, 0.1996],
+          "rotation": 0.1047
+        },
+        {
+          "index": 1,
+          "rect": [0.5262, 0.3171, 0.3953, 0.1996],
+          "rotation": -0.1047
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "sum vầy",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.3837, 0.7849],
+          "scale": 1.1364,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/lantern.webp",
+          "center": [0.7927, 0.3071],
+          "scale": 0.6698,
+          "rotation": 0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/lixi.webp",
+          "center": [0.2064, 0.6381],
+          "scale": 0.6698,
+          "rotation": -0.1047,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/apricot.webp",
+          "center": [0.7908, 0.6239],
+          "scale": 0.6279,
+          "rotation": 0.1047,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-trung-thu",
+      "name": "Trung thu",
+      "category": "seasonal",
+      "tier": "pro",
+      "checksum": "5ff3520c824e2b1e",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-trung-thu/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-trung-thu/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2606, 0.2887, 0.4419, 0.2146],
+          "rotation": 0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "trung thu",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.3837, 0.868],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/rabbit.webp",
+          "center": [0.1976, 0.6443],
+          "scale": 0.7674,
+          "rotation": 0.1047,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/mooncake.webp",
+          "center": [0.7772, 0.6232],
+          "scale": 0.6698,
+          "rotation": -0.1396,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/carp.webp",
+          "center": [0.507, 0.7511],
+          "scale": 0.6698,
+          "rotation": 0,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-merry",
+      "name": "Merry",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "ad11ed9e6559835f",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-merry/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-merry/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.073, 0.2849, 0.3721, 0.1824],
+          "rotation": 0.0873
+        },
+        {
+          "index": 1,
+          "rect": [0.5533, 0.2981, 0.3721, 0.1824],
+          "rotation": -0.0873
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "merry",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.3837, 0.8836],
+          "scale": 0.8636,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/tree.webp",
+          "center": [0.8271, 0.7339],
+          "scale": 0.8372,
+          "rotation": 0.0698,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/reindeer.webp",
+          "center": [0.2151, 0.7109],
+          "scale": 0.6977,
+          "rotation": -0.1396,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-first-frost",
+      "name": "First frost",
+      "category": "seasonal",
+      "tier": "pro",
+      "checksum": "cb70c31548471b71",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-first-frost/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-first-frost/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.2661, 0.8605, 0.2468],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.0698, 0.5343, 0.4093, 0.1888],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5209, 0.5343, 0.4093, 0.1888],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "first frost",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.6279, 0.7827],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.8125, 0.2985],
+          "scale": 0.586,
+          "rotation": 0.1047,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowman.webp",
+          "center": [0.2106, 0.795],
+          "scale": 0.6419,
+          "rotation": -0.1047,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-coffee-break",
+      "name": "Coffee break",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "df3b64915ca2e369",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-coffee-break/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-coffee-break/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3838, 0.5843, 0.3023, 0.1395],
+          "rotation": -0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "coffee o'clock",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.493],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/coffee.webp",
+          "center": [0.2586, 0.3733],
+          "scale": 1.1163,
+          "rotation": 0.1047,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/croissant.webp",
+          "center": [0.739, 0.3767],
+          "scale": 0.8372,
+          "rotation": -0.1396,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/cupcake.webp",
+          "center": [0.8012, 0.7027],
+          "scale": 0.6977,
+          "rotation": 0.1047,
+          "order": 3
+        }
+      ]
+    }
+  ]
+}

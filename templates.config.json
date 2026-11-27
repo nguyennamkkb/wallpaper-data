@@ -1,0 +1,18 @@
+{
+  "version": "template-1",
+  "templates": [
+    { "n": 12, "id": "tpl-golden-hour", "name": "Golden hour", "category": "polaroid", "tier": "free" },
+    { "n": 13, "id": "tpl-cafe-morning", "name": "Café morning", "category": "polaroid", "tier": "pro" },
+    { "n": 14, "id": "tpl-seaside", "name": "Seaside", "category": "polaroid", "tier": "free" },
+    { "n": 15, "id": "tpl-night-drive", "name": "Night drive", "category": "collage", "tier": "free" },
+    { "n": 16, "id": "tpl-nine", "name": "Nine", "category": "collage", "tier": "pro" },
+    { "n": 17, "id": "tpl-spring-issue", "name": "Spring issue", "category": "seasonal", "tier": "free" },
+    { "n": 18, "id": "tpl-paper-scraps", "name": "Paper scraps", "category": "collage", "tier": "pro" },
+    { "n": 19, "id": "tpl-duo", "name": "Duo", "category": "collage", "tier": "pro" },
+    { "n": 20, "id": "tpl-tet-sum-vay", "name": "Tết sum vầy", "category": "seasonal", "tier": "free" },
+    { "n": 21, "id": "tpl-trung-thu", "name": "Trung thu", "category": "seasonal", "tier": "pro" },
+    { "n": 22, "id": "tpl-merry", "name": "Merry", "category": "seasonal", "tier": "free" },
+    { "n": 23, "id": "tpl-first-frost", "name": "First frost", "category": "seasonal", "tier": "pro" },
+    { "n": 24, "id": "tpl-coffee-break", "name": "Coffee break", "category": "polaroid", "tier": "pro" }
+  ]
+}
