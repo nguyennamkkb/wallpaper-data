@@ -2,7 +2,7 @@
 """Publish remote templates (Figma export -> image/templates + data/template.json).
 
 Inputs:
-  templates.config.json                      n, id, name, category, tier per template
+  templates.config.json                      n, id, name, category, tier (+ optional maxPhotos) per template
   out/template-figma/figma-draft.json        slots / texts / stickers (fractions of 430x932)
   out/template-figma/background/tmp-bg-tpl-NN@3x.jpg   1290x2796
   out/template-figma/thumb/tmp-thumb-tpl-NN@2x.jpg      860x1864
@@ -116,7 +116,7 @@ def render_json(data) -> str:
 
 def main():
     dry = "--dry-run" in sys.argv
-    config = sorted(json.loads(CONFIG.read_text())["templates"], key=lambda c: c["n"])
+    config = json.loads(CONFIG.read_text())["templates"]  # file order = manifest order
     drafts = {d["n"]: d for d in json.loads((SRC / "figma-draft.json").read_text())}
     stats = {"same": 0, "changed": 0}
     templates, stickers = [], set()
@@ -129,19 +129,24 @@ def main():
         write_if_changed(TPL_DIR / tid / "background.jpg", bg, dry, stats)
         write_if_changed(TPL_DIR / tid / "thumb.webp", thumb, dry, stats)
         slots, elements = build_content(drafts[n])
-        if not slots:
-            print(f"  WARN {tid}: empty slot list")
+        if not slots and not elements:
+            raise SystemExit(f"tpl {n}: no slots and no elements")
         stickers |= {e["stickerRef"].rsplit("/", 1)[1][:-5] for e in elements if e["kind"] == "sticker"}
         body = json.dumps({"slots": slots, "elements": elements}, ensure_ascii=False,
                           sort_keys=True, separators=(",", ":")).encode()
         checksum = hashlib.sha256(bg + thumb + body).hexdigest()[:16]
-        templates.append({
+        entry = {
             "id": tid, "name": c["name"], "category": c["category"], "tier": c["tier"],
             "checksum": checksum,
             "thumbnail": f"{BASE_URL}/templates/{tid}/thumb.webp", "preview": "",
+        }
+        if "maxPhotos" in c:
+            entry["maxPhotos"] = int(c["maxPhotos"])
+        entry.update({
             "background": f"{BASE_URL}/templates/{tid}/background.jpg",
             "slots": slots, "elements": elements,
         })
+        templates.append(entry)
 
     for name in sorted(stickers):
         write_if_changed(TPL_DIR / "stickers" / f"{name}.webp", build_sticker(name), dry, stats)

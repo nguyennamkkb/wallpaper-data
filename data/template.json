@@ -3108,6 +3108,5038 @@
           "order": 2
         }
       ]
+    },
+    {
+      "id": "tpl-sea-friends",
+      "name": "Sea friends",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "49513834263e79cd",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-sea-friends/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-sea-friends/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "sea friends",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.7849],
+          "scale": 1.1364,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/jelly.webp",
+          "center": [0.722, 0.3422],
+          "scale": 0.7674,
+          "rotation": -0.1047,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/whale.webp",
+          "center": [0.3258, 0.428],
+          "scale": 1.2558,
+          "rotation": 0.1047,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/octopus.webp",
+          "center": [0.7653, 0.5253],
+          "scale": 0.9767,
+          "rotation": -0.1396,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/puffer.webp",
+          "center": [0.269, 0.6481],
+          "scale": 0.8372,
+          "rotation": 0.0698,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-space-trip",
+      "name": "Space trip",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "f46f9f27261d28c0",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-space-trip/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-space-trip/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "space trip",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.7849],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/planet.webp",
+          "center": [0.6903, 0.3349],
+          "scale": 0.7674,
+          "rotation": 0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/rocket.webp",
+          "center": [0.4731, 0.4031],
+          "scale": 1.186,
+          "rotation": -0.1047,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.2122, 0.6057],
+          "scale": 0.6698,
+          "rotation": -0.0698,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/shooting.webp",
+          "center": [0.6713, 0.6754],
+          "scale": 0.8372,
+          "rotation": 0.1745,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-plant-corner",
+      "name": "Plant corner",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "99317be7ebbef7b0",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-plant-corner/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-plant-corner/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "plant corner",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.8128],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/succulent.webp",
+          "center": [0.2781, 0.4078],
+          "scale": 1.0465,
+          "rotation": 0.0698,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/cactus.webp",
+          "center": [0.701, 0.4269],
+          "scale": 0.907,
+          "rotation": -0.1047,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/monstera.webp",
+          "center": [0.3009, 0.6226],
+          "scale": 0.907,
+          "rotation": -0.0698,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/watering.webp",
+          "center": [0.6769, 0.6736],
+          "scale": 0.8372,
+          "rotation": 0.1396,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-biet-on",
+      "name": "Biết ơn",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "be5285fea2a86eed",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-biet-on/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-biet-on/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "biết ơn",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.3975],
+          "scale": 1.8182,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "những điều nhỏ",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.4882],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8458, 0.6916],
+          "scale": 0.7674,
+          "rotation": -0.1745,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/sun.webp",
+          "center": [0.188, 0.7556],
+          "scale": 0.6698,
+          "rotation": 0.1396,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-film-roll",
+      "name": "Film roll",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "2a20091809430e2a",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-roll/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-roll/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "roll 03",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.3837, 0.9415],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-heart-of-photos",
+      "name": "Heart of photos",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "da9a08390f5e1d32",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-heart-of-photos/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-heart-of-photos/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1465, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2256, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3047, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.3837, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.4628, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5419, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.6209, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.7, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.7791, 0.3777, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.1465, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.2256, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.3047, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.3837, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.4628, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.5419, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.6209, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.7, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.7791, 0.4142, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.1465, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.2256, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.3047, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.3837, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.4628, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.5419, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.6209, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.7, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.7791, 0.4506, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.1465, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.2256, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.3047, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3837, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.4628, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.5419, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.6209, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.7, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.7791, 0.4871, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.1465, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.2256, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.3047, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.3837, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.4628, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.5419, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.6209, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.7, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.7791, 0.5236, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.2256, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.3047, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.3837, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.4628, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.5419, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.6209, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.7, 0.5601, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.3047, 0.5966, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.3837, 0.5966, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.4628, 0.5966, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.5419, 0.5966, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.6209, 0.5966, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.3837, 0.633, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.4628, 0.633, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.5419, 0.633, 0.0744, 0.0343],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.4628, 0.6695, 0.0744, 0.0343],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "made of us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4651, 0.8906],
+          "scale": 1.0909,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-heart-mosaic",
+      "name": "Heart mosaic",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "ab82c52bd8e48afa",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-heart-mosaic/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-heart-mosaic/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2279, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2884, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3488, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4093, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5302, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5907, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.6512, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.7116, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.1674, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.2279, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.2884, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.3488, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.4093, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.4698, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.5302, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.5907, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.6512, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.7116, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.7721, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.1674, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.2279, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.2884, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.4093, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.4698, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.5302, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.6512, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.7116, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.7721, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.1674, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.2279, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.2884, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.3488, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.4093, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.4698, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.5302, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.5907, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.6512, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.7116, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.7721, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.1674, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.2279, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.2884, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.3488, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.4093, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.4698, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.5302, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.5907, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.6512, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.7116, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.7721, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.2279, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.2884, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.3488, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.4093, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.4698, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.5302, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.5907, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.6512, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.7116, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 61,
+          "rect": [0.2279, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 62,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 63,
+          "rect": [0.3488, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 64,
+          "rect": [0.4093, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 65,
+          "rect": [0.4698, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 66,
+          "rect": [0.5302, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 67,
+          "rect": [0.5907, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 68,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 69,
+          "rect": [0.7116, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 70,
+          "rect": [0.2884, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 71,
+          "rect": [0.3488, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 72,
+          "rect": [0.4093, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 73,
+          "rect": [0.4698, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 74,
+          "rect": [0.5302, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 75,
+          "rect": [0.5907, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 76,
+          "rect": [0.6512, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 77,
+          "rect": [0.3488, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 78,
+          "rect": [0.4093, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 79,
+          "rect": [0.4698, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 80,
+          "rect": [0.5302, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 81,
+          "rect": [0.5907, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 82,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "all heart",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4884, 0.8466],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.8626, 0.3566],
+          "scale": 0.5302,
+          "rotation": -0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-star-mosaic",
+      "name": "Star mosaic",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "d10457f1d7397c96",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-star-mosaic/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-star-mosaic/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3488, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4093, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.4698, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5302, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.5907, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3488, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.4093, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.4698, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.5302, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.5907, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.3488, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.4093, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.4698, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.5302, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.5907, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.3488, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.4093, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.4698, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.5302, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.5907, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.4093, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.4698, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.5302, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.4698, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "you are the star",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4884, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.1716, 0.3493],
+          "scale": 0.4884,
+          "rotation": 0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-flower-mosaic",
+      "name": "Flower mosaic",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "c1e28f707015e8d9",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-flower-mosaic/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-flower-mosaic/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3721, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4233, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5256, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5767, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.3209, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.3721, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.4233, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.4744, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.5256, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.5767, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.6279, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.2698, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.3209, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.3721, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.4233, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.4744, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.5256, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.5767, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.6279, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.6791, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.2698, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.3209, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.3721, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.4233, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.4744, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.5256, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.5767, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.6279, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.6791, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2186, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.2698, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.3209, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.3721, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.4233, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.4744, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.5256, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.5767, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.6279, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.6791, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.7302, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.2186, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.2698, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.3209, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.3721, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.4233, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.4744, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.5256, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.5767, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.6279, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.6791, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.7302, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.2186, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.2698, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.3209, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.3721, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.4233, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.4744, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.5256, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.5767, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.6279, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.6791, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 61,
+          "rect": [0.7302, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 62,
+          "rect": [0.2698, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 63,
+          "rect": [0.3209, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 64,
+          "rect": [0.3721, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 65,
+          "rect": [0.4233, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 66,
+          "rect": [0.4744, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 67,
+          "rect": [0.5256, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 68,
+          "rect": [0.5767, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 69,
+          "rect": [0.6279, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 70,
+          "rect": [0.6791, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 71,
+          "rect": [0.2698, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 72,
+          "rect": [0.3209, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 73,
+          "rect": [0.3721, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 74,
+          "rect": [0.4233, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 75,
+          "rect": [0.4744, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 76,
+          "rect": [0.5256, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 77,
+          "rect": [0.5767, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 78,
+          "rect": [0.6279, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 79,
+          "rect": [0.6791, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 80,
+          "rect": [0.3209, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 81,
+          "rect": [0.3721, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 82,
+          "rect": [0.4233, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 83,
+          "rect": [0.4744, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 84,
+          "rect": [0.5256, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 85,
+          "rect": [0.5767, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 86,
+          "rect": [0.6279, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 87,
+          "rect": [0.3721, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 88,
+          "rect": [0.4233, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 89,
+          "rect": [0.5256, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 90,
+          "rect": [0.5767, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "bloom season",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8551, 0.3489],
+          "scale": 0.5023,
+          "rotation": -0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-moon-mosaic",
+      "name": "Moon mosaic",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "b97b4d3c85d404c6",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-moon-mosaic/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-moon-mosaic/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3488, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4093, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.4698, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5302, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5907, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.2884, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.4093, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.4698, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.5302, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.6512, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.2279, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.2884, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.3488, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.4093, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.4698, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.5302, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.5907, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.6512, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.7116, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.2279, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.2884, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.3488, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.4093, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.4698, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.5302, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.5907, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.6512, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.7116, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.2279, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.2884, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.3488, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.4093, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.4698, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.5302, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.5907, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.6512, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.7116, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.2279, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.3488, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.4093, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.4698, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.5302, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.5907, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.7116, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.2279, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.2884, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.3488, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.4093, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.4698, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.5302, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.5907, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.6512, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.7116, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.2884, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.3488, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.4093, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.4698, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 61,
+          "rect": [0.5302, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 62,
+          "rect": [0.5907, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 63,
+          "rect": [0.6512, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 64,
+          "rect": [0.3488, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 65,
+          "rect": [0.4093, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 66,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 67,
+          "rect": [0.5302, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 68,
+          "rect": [0.5907, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "full moon",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.1768, 0.36],
+          "scale": 0.5023,
+          "rotation": 0.1047,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-diamond-mosaic",
+      "name": "Diamond mosaic",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "94f5586d062decc3",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-diamond-mosaic/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-diamond-mosaic/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.4698, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4093, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.4698, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5302, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.4093, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.4698, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.5302, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.2884, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.3488, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.4093, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.4698, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.5302, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.5907, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.6512, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.2279, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.2884, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.3488, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.4093, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.4698, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.5302, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.5907, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.6512, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.7116, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.1674, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.2279, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.2884, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.3488, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.4093, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.4698, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.5302, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.5907, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.6512, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.7116, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.7721, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.2279, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.3488, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.4093, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.4698, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.5302, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.5907, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.7116, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.2884, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.3488, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.4093, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.4698, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.5302, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.5907, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.6512, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.3488, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.4093, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.4698, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.5302, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.5907, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.4093, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.5302, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.4698, 0.633, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "sharp edges",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-honeycomb",
+      "name": "Honeycomb",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "b0c48e6bf0972103",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-honeycomb/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-honeycomb/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3209, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3721, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.4233, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4744, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5256, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5767, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.6279, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3209, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.3721, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.4233, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.4744, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.5256, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.5767, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.6279, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.2698, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.3209, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.3721, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.4233, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.4744, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.5256, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.5767, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.6279, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.6791, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.2186, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.2698, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.3209, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.3721, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.4233, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.4744, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.5256, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.5767, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.6279, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.6791, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.7302, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.2186, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.2698, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.3209, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.3721, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.4233, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.4744, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.5256, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.5767, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.6279, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.6791, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.7302, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.2186, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.2698, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.3209, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.3721, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.4233, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.4744, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.5256, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.5767, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.6279, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.6791, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.7302, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.2698, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.3209, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.3721, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.4233, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.4744, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 61,
+          "rect": [0.5256, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 62,
+          "rect": [0.5767, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 63,
+          "rect": [0.6279, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 64,
+          "rect": [0.6791, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 65,
+          "rect": [0.3209, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 66,
+          "rect": [0.3721, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 67,
+          "rect": [0.4233, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 68,
+          "rect": [0.4744, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 69,
+          "rect": [0.5256, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 70,
+          "rect": [0.5767, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 71,
+          "rect": [0.6279, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 72,
+          "rect": [0.3209, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 73,
+          "rect": [0.3721, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 74,
+          "rect": [0.4233, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 75,
+          "rect": [0.4744, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 76,
+          "rect": [0.5256, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 77,
+          "rect": [0.5767, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 78,
+          "rect": [0.6279, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "honeycomb",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8584],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.1676, 0.3469],
+          "scale": 0.4605,
+          "rotation": 0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-peak",
+      "name": "Peak",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "28335fcc7dfe120c",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-peak/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-peak/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2279, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2884, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4093, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.4698, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5302, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.6512, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.7116, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.2884, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.3488, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.4093, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.4698, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.5302, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.5907, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.6512, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.2884, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.3488, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.4093, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.4698, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.5302, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.5907, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.6512, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.3488, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.4093, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.4698, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.5302, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.5907, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.3488, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.4093, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.4698, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.5302, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.5907, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.4093, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.4698, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.5302, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.4698, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "one peak",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-outline-of-us",
+      "name": "Outline of us",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "189a8f66f5bb12db",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-outline-of-us/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-outline-of-us/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2279, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2884, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3488, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4093, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5302, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5907, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.6512, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.7116, 0.3541, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.1674, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.2279, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.4698, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.7116, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.7721, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.1674, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.2279, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.7116, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.7721, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.1674, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.7721, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.1674, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.2279, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.7116, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.7721, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.2279, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.7116, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.2279, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.7116, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2884, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3488, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.5907, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.6512, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.3488, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.4093, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.5302, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.5907, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "outline of us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-waxing",
+      "name": "Waxing",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "66d310eface0831a",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-waxing/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-waxing/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.4674, 0.3541, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3349, 0.3745, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3791, 0.3745, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4233, 0.3745, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.2907, 0.3948, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.3349, 0.3948, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.3791, 0.3948, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.2465, 0.4152, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.2907, 0.4152, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.3349, 0.4152, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.3791, 0.4152, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.2023, 0.4356, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.2465, 0.4356, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.2907, 0.4356, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.3349, 0.4356, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.3791, 0.4356, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.2023, 0.456, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.2465, 0.456, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.2907, 0.456, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.3349, 0.456, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.3791, 0.456, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.2023, 0.4764, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.2465, 0.4764, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.2907, 0.4764, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.3349, 0.4764, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.3791, 0.4764, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.1581, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.2023, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.2465, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2907, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3349, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.3791, 0.4968, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.2023, 0.5172, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.2465, 0.5172, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.2907, 0.5172, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.3349, 0.5172, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.3791, 0.5172, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.2023, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.2465, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.2907, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.3349, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.3791, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.4233, 0.5376, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.2023, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.2465, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.2907, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.3349, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.3791, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.4233, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.4674, 0.5579, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.2465, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.2907, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 52,
+          "rect": [0.3349, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 53,
+          "rect": [0.3791, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 54,
+          "rect": [0.4233, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 55,
+          "rect": [0.4674, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 56,
+          "rect": [0.5116, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 57,
+          "rect": [0.5558, 0.5783, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 58,
+          "rect": [0.2907, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 59,
+          "rect": [0.3349, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 60,
+          "rect": [0.3791, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 61,
+          "rect": [0.4233, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 62,
+          "rect": [0.4674, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 63,
+          "rect": [0.5116, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 64,
+          "rect": [0.5558, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 65,
+          "rect": [0.6, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 66,
+          "rect": [0.6442, 0.5987, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 67,
+          "rect": [0.3349, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 68,
+          "rect": [0.3791, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 69,
+          "rect": [0.4233, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 70,
+          "rect": [0.4674, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 71,
+          "rect": [0.5116, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 72,
+          "rect": [0.5558, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 73,
+          "rect": [0.6, 0.6191, 0.0395, 0.0182],
+          "rotation": 0
+        },
+        {
+          "index": 74,
+          "rect": [0.4674, 0.6395, 0.0395, 0.0182],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "waxing",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4651, 0.8552],
+          "scale": 1.1818,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-halo",
+      "name": "Halo",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "745c1b03d62445d3",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-halo/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-halo/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3488, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4093, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.4698, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5302, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5907, 0.382, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.2884, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.3488, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.4093, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.5302, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.5907, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.6512, 0.4099, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.2279, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.2884, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.6512, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.7116, 0.4378, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.2279, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.2884, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.6512, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.7116, 0.4657, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.2279, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.7116, 0.4936, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.2279, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.2884, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.6512, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.7116, 0.5215, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.2279, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.2884, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.6512, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.7116, 0.5494, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2884, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3488, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.4093, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.5302, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.5907, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.6512, 0.5773, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.3488, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.4093, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.4698, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.5302, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.5907, 0.6052, 0.0558, 0.0258],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "halo",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.8501, 0.3388],
+          "scale": 0.4884,
+          "rotation": -0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-cell-by-cell",
+      "name": "Cell by cell",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "59bc45f071e940a9",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-cell-by-cell/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-cell-by-cell/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3209, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3721, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.4233, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.4744, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5256, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5767, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.6279, 0.3884, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3209, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.3721, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.4233, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.4744, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.5256, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.5767, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.6279, 0.412, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.2698, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.3209, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.6279, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.6791, 0.4356, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.2186, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.2698, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.3209, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.6279, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.6791, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.7302, 0.4592, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.2186, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.2698, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.6791, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.7302, 0.4828, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.2186, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2698, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3209, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.6279, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.6791, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.7302, 0.5064, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.2698, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.3209, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.6279, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.6791, 0.53, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.3209, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.3721, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.4233, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.4744, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.5256, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.5767, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.6279, 0.5536, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.3209, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.3721, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.4233, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 48,
+          "rect": [0.4744, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 49,
+          "rect": [0.5256, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 50,
+          "rect": [0.5767, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 51,
+          "rect": [0.6279, 0.5773, 0.0465, 0.0215],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "cell by cell",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-petal-by-petal",
+      "name": "Petal by petal",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "9f7631017e038e02",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-petal-by-petal/thumb.webp",
+      "preview": "",
+      "maxPhotos": 6,
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-petal-by-petal/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3721, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4233, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.5256, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5767, 0.367, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.3209, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.3721, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.4233, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.4744, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.5256, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.5767, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.6279, 0.3906, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.2698, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 12,
+          "rect": [0.3209, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 13,
+          "rect": [0.6279, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 14,
+          "rect": [0.6791, 0.4142, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 15,
+          "rect": [0.2698, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 16,
+          "rect": [0.3209, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 17,
+          "rect": [0.6279, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 18,
+          "rect": [0.6791, 0.4378, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 19,
+          "rect": [0.2186, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 20,
+          "rect": [0.2698, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 21,
+          "rect": [0.6791, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 22,
+          "rect": [0.7302, 0.4614, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 23,
+          "rect": [0.2186, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 24,
+          "rect": [0.7302, 0.485, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 25,
+          "rect": [0.2186, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 26,
+          "rect": [0.2698, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 27,
+          "rect": [0.6791, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 28,
+          "rect": [0.7302, 0.5086, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 29,
+          "rect": [0.2698, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 30,
+          "rect": [0.3209, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 31,
+          "rect": [0.6279, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 32,
+          "rect": [0.6791, 0.5322, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 33,
+          "rect": [0.2698, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 34,
+          "rect": [0.3209, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 35,
+          "rect": [0.6279, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 36,
+          "rect": [0.6791, 0.5558, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 37,
+          "rect": [0.3209, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 38,
+          "rect": [0.3721, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 39,
+          "rect": [0.4233, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 40,
+          "rect": [0.4744, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 41,
+          "rect": [0.5256, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 42,
+          "rect": [0.5767, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 43,
+          "rect": [0.6279, 0.5794, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 44,
+          "rect": [0.3721, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 45,
+          "rect": [0.4233, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 46,
+          "rect": [0.5256, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        },
+        {
+          "index": 47,
+          "rect": [0.5767, 0.603, 0.0465, 0.0215],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "petal by petal",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8573],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8551, 0.3489],
+          "scale": 0.5023,
+          "rotation": -0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-admit-three",
+      "name": "Admit three",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "4db2e02d0ecc7535",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-admit-three/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-admit-three/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "row A / seat 12",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.345],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "one night only",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.3954],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "row B / seat 04",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.5274],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "text",
+          "text": "same night",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.5778],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 3
+        },
+        {
+          "kind": "text",
+          "text": "row C / seat 08",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.7098],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 4
+        },
+        {
+          "kind": "text",
+          "text": "keep this one",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.7602],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 5
+        },
+        {
+          "kind": "text",
+          "text": "three of us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5023, 0.8852],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 6
+        }
+      ]
+    },
+    {
+      "id": "tpl-love-love-love",
+      "name": "Love, love, love",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "8da1cb071e779447",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-love-love-love/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-love-love-love/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FF8A7A",
+          "center": [0.4744, 0.3734],
+          "scale": 1.7273,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFB3D9",
+          "center": [0.7209, 0.4984],
+          "scale": 2.1818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#CDBBFF",
+          "center": [0.4558, 0.5885],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "text",
+          "text": "love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#9ED8FF",
+          "center": [0.7674, 0.7162],
+          "scale": 2,
+          "rotation": 0,
+          "order": 3
+        },
+        {
+          "kind": "text",
+          "text": "love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8155],
+          "scale": 1.5909,
+          "rotation": 0,
+          "order": 4
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.8512, 0.8807],
+          "scale": 0.5302,
+          "rotation": -0.1745,
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "tpl-echo",
+      "name": "Echo",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "b652f596fc3f5568",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-echo/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-echo/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "home",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5907, 0.4812],
+          "scale": 2.9091,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "home",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5721, 0.4683],
+          "scale": 2.9091,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "is where you are",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5349, 0.6046],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-yay",
+      "name": "Yay",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "c8e218380642459d",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-yay/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-yay/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "yay!",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5721, 0.4662],
+          "scale": 3.4091,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "good things happened",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8036],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.1997, 0.3623],
+          "scale": 0.5721,
+          "rotation": 0.2443,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8052, 0.3541],
+          "scale": 0.5442,
+          "rotation": -0.2094,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/rainbow.webp",
+          "center": [0.5, 0.6706],
+          "scale": 0.907,
+          "rotation": 0,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-lined-note",
+      "name": "Lined note",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "4f59435a24bee44a",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-lined-note/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-lined-note/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "today i kept",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.3273],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "the little",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.3809],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "things",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.4345],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.7508, 0.7404],
+          "scale": 0.5163,
+          "rotation": -0.1745,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-good-night",
+      "name": "Good night",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "fee55cb300ebaf46",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-good-night/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-good-night/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "good",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4977, 0.5263],
+          "scale": 2.1818,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "night",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4977, 0.6336],
+          "scale": 2.1818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "sleep soft",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4605, 0.7312],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.7467, 0.3731],
+          "scale": 0.8372,
+          "rotation": 0.1396,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.1963, 0.3439],
+          "scale": 0.4884,
+          "rotation": 0.1745,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-one-more-year",
+      "name": "One more year",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "301762c366cac484",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-one-more-year/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-one-more-year/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "one more year",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.8605],
+          "scale": 1.0909,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-and-so-it-begins",
+      "name": "And so it begins",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "db61ee086efeb2f7",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-and-so-it-begins/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-and-so-it-begins/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "and so",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4977, 0.5477],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "it begins",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4977, 0.6293],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "new year, same us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.507, 0.7371],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-be-mine",
+      "name": "Be mine",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "5e9904ff5d31eefb",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-be-mine/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-be-mine/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "be mine",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.6443],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "always, actually",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4977, 0.7006],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.4744, 0.4248],
+          "scale": 1.3953,
+          "rotation": 0.1047,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.2175, 0.78],
+          "scale": 0.4884,
+          "rotation": -0.2094,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.7688, 0.8129],
+          "scale": 0.4326,
+          "rotation": 0.2443,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-merry-and-bright",
+      "name": "Merry & bright",
+      "category": "seasonal",
+      "tier": "pro",
+      "checksum": "c5f94d3c76174ab6",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-merry-and-bright/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-merry-and-bright/background.jpg",
+      "slots": [],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "merry &",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5209, 0.6819],
+          "scale": 1.2727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "bright",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5209, 0.7591],
+          "scale": 1.2727,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/tree.webp",
+          "center": [0.7465, 0.3981],
+          "scale": 1.186,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.1888, 0.3666],
+          "scale": 0.5023,
+          "rotation": 0.1745,
+          "order": 3
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.8492, 0.5806],
+          "scale": 0.4047,
+          "rotation": -0.2443,
+          "order": 4
+        }
+      ]
     }
   ]
 }

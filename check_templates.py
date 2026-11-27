@@ -50,8 +50,6 @@ def check_template(t, errs):
     check_size(url_file(t.get("background"), errs, "background"), (1290, 2796), "background", errs)
     check_size(url_file(t.get("thumbnail"), errs, "thumbnail"), (860, 1864), "thumbnail", errs)
     slots = t.get("slots") or []
-    if not slots:
-        errs.append("no slots")
     if [s.get("index") for s in slots] != list(range(len(slots))):
         errs.append("slot indexes not 0..n-1")
     for s in slots:
@@ -61,6 +59,14 @@ def check_template(t, errs):
         elif r[0] + r[2] > 1.02 or r[1] + r[3] > 1.02:
             errs.append(f"slot {s.get('index')}: rect exceeds frame")
     els = t.get("elements") or []
+    if not slots and not els:
+        errs.append("no slots and no elements")
+    mp = t.get("maxPhotos")
+    if "maxPhotos" in t:
+        if not isinstance(mp, int) or isinstance(mp, bool) or not 1 <= mp <= 12:
+            errs.append(f"maxPhotos {mp!r} not an integer 1..12")
+        elif not slots:
+            errs.append("maxPhotos set but no slots")
     orders = [e.get("order") for e in els]
     if len(set(orders)) != len(orders):
         errs.append("duplicate element order")
@@ -75,7 +81,7 @@ def check_template(t, errs):
                 url_file(e["stickerRef"], errs, "stickerRef")
         else:
             errs.append(f"unknown element kind {e.get('kind')!r}")
-    return len(slots), len(els)
+    return len(slots), len(els), mp
 
 
 def main():
@@ -97,8 +103,8 @@ def main():
         if tid in seen:
             errs.append("duplicate id")
         seen.add(tid)
-        ns, ne = check_template(t, errs)
-        print(f"{tid}\tslots={ns}\telements={ne}\t{'FAIL' if errs else 'OK'}")
+        ns, ne, mp = check_template(t, errs)
+        print(f"{tid}\tslots={ns}\telements={ne}\tmaxPhotos={mp if mp is not None else '-'}\t{'FAIL' if errs else 'OK'}")
         for e in errs:
             print(f"    - {e}")
         bad += bool(errs)
