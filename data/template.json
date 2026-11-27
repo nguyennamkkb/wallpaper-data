@@ -702,6 +702,2412 @@
           "order": 3
         }
       ]
+    },
+    {
+      "id": "tpl-chill",
+      "name": "Chill",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "8ce24880c60f8dfc",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-chill/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-chill/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3112, 0.7575, 0.3023, 0.1395],
+          "rotation": -0.0524
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "chill",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.4083],
+          "scale": 2.1818,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.8115, 0.7086],
+          "scale": 0.7674,
+          "rotation": 0.1047,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-tuan-moi",
+      "name": "Tuần mới",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "43fe64f8e9e9814a",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-tuan-moi/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-tuan-moi/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.5502, 0.6599, 0.3023, 0.1395],
+          "rotation": 0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "tuần mới",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.3653],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "thật dịu dàng",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.4474],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/sun.webp",
+          "center": [0.188, 0.7019],
+          "scale": 0.6698,
+          "rotation": 0.1396,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-good-vibes",
+      "name": "Good vibes",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "ec8534fd04bebeac",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-good-vibes/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-good-vibes/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.4419, 0.6009, 0.4884, 0.2682],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "good vibes",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3837, 0.3809],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.829, 0.389],
+          "scale": 0.6977,
+          "rotation": -0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/rainbow.webp",
+          "center": [0.2172, 0.6716],
+          "scale": 0.8372,
+          "rotation": 0.1047,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-hanging-memories",
+      "name": "Hanging memories",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "95960aa2090638fe",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-hanging-memories/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-hanging-memories/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1017, 0.3496, 0.3023, 0.1502],
+          "rotation": 0.0524
+        },
+        {
+          "index": 1,
+          "rect": [0.4855, 0.3426, 0.3023, 0.1502],
+          "rotation": -0.0349
+        },
+        {
+          "index": 2,
+          "rect": [0.224, 0.6971, 0.2558, 0.1223],
+          "rotation": -0.0349
+        },
+        {
+          "index": 3,
+          "rect": [0.5405, 0.7031, 0.2558, 0.1223],
+          "rotation": 0.0524
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "hanging on",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.9083],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-admit-two",
+      "name": "Admit two",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "9a834f7c5ad3352c",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-admit-two/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-admit-two/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1535, 0.3047, 0.693, 0.1931],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "admit two",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5023, 0.5933],
+          "scale": 1.1818,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "one sunset, two people",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5023, 0.6513],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "monday, 27 oct",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5023, 0.7259],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.8302, 0.2915],
+          "scale": 0.614,
+          "rotation": -0.1745,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-washi-wall",
+      "name": "Washi wall",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "9a12f74fc8817bc5",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-washi-wall/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-washi-wall/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0778, 0.2869, 0.3023, 0.1459],
+          "rotation": 0.1047
+        },
+        {
+          "index": 1,
+          "rect": [0.6105, 0.2631, 0.3023, 0.1459],
+          "rotation": -0.0873
+        },
+        {
+          "index": 2,
+          "rect": [0.1192, 0.5092, 0.3023, 0.1459],
+          "rotation": -0.0698
+        },
+        {
+          "index": 3,
+          "rect": [0.5742, 0.5389, 0.3023, 0.1459],
+          "rotation": 0.0873
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "wall of us",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.8004],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-circles",
+      "name": "Circles",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "dc82ac92447f250d",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-circles/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-circles/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0837, 0.3219, 0.2558, 0.118],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3721, 0.2747, 0.307, 0.1416],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.7023, 0.3219, 0.2326, 0.1073],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.2047, 0.5, 0.307, 0.1416],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.5488, 0.5086, 0.2791, 0.1288],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "us, in circles",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4186, 0.7795],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8806, 0.7447],
+          "scale": 0.586,
+          "rotation": -0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-bento-day",
+      "name": "Bento day",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "97f7e5440107703e",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-bento-day/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-bento-day/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.2682, 0.5814, 0.3219],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.6791, 0.2682, 0.2977, 0.1524],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6791, 0.4335, 0.2977, 0.1567],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.0698, 0.603, 0.907, 0.1824],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "bento day",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.8433],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-pocket",
+      "name": "Pocket",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "02c20b4dfa3af334",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-pocket/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-pocket/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1149, 0.3474, 0.2744, 0.1695],
+          "rotation": 0.1047
+        },
+        {
+          "index": 1,
+          "rect": [0.3691, 0.3153, 0.2744, 0.1695],
+          "rotation": -0.0349
+        },
+        {
+          "index": 2,
+          "rect": [0.6092, 0.3341, 0.2744, 0.1695],
+          "rotation": -0.1047
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "keep these",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.8224],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/heart.webp",
+          "center": [0.4903, 0.6849],
+          "scale": 0.6279,
+          "rotation": -0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-stay-soft",
+      "name": "Stay soft",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "b61267de61018d71",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stay-soft/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stay-soft/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.6279, 0.6438, 0.2791, 0.1288],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "stay",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.3745],
+          "scale": 2.2727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "soft",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.4968],
+          "scale": 2.2727,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.2058, 0.7027],
+          "scale": 0.6977,
+          "rotation": 0.1047,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-after-dark",
+      "name": "After dark",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "7ffbf16ef53cf032",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-after-dark/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-after-dark/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1395, 0.2682, 0.7209, 0.4399],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "after dark",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4419, 0.8476],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/plant.webp",
+          "center": [0.7929, 0.6658],
+          "scale": 0.6419,
+          "rotation": 0.1047,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-hand-of-cards",
+      "name": "Hand of cards",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "3d64400012f3a20b",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-hand-of-cards/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-hand-of-cards/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0073, 0.4593, 0.2326, 0.1073],
+          "rotation": 0.384
+        },
+        {
+          "index": 1,
+          "rect": [0.1941, 0.4274, 0.2326, 0.1073],
+          "rotation": 0.192
+        },
+        {
+          "index": 2,
+          "rect": [0.3767, 0.4034, 0.2326, 0.1073],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5543, 0.4028, 0.2326, 0.1073],
+          "rotation": -0.192
+        },
+        {
+          "index": 4,
+          "rect": [0.7258, 0.4111, 0.2326, 0.1073],
+          "rotation": -0.384
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "hand of memories",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.801],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-sunburst",
+      "name": "Sunburst",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "221c07507fb8d96f",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-sunburst/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-sunburst/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0142, 0.6318, 0.2047, 0.088],
+          "rotation": 0.3491
+        },
+        {
+          "index": 1,
+          "rect": [0.2133, 0.5668, 0.2047, 0.088],
+          "rotation": 0.1745
+        },
+        {
+          "index": 2,
+          "rect": [0.4023, 0.5365, 0.2047, 0.088],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5877, 0.5475, 0.2047, 0.088],
+          "rotation": -0.1745
+        },
+        {
+          "index": 4,
+          "rect": [0.7642, 0.5936, 0.2047, 0.088],
+          "rotation": -0.3491
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "around us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.8466],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-contact-sheet",
+      "name": "Contact sheet",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "dcc1656745d8a55d",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-contact-sheet/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-contact-sheet/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0884, 0.2682, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3535, 0.2682, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6186, 0.2682, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.0884, 0.382, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.3535, 0.382, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.6186, 0.382, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.0884, 0.4957, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3535, 0.4957, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.6186, 0.4957, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 9,
+          "rect": [0.0884, 0.6094, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 10,
+          "rect": [0.3535, 0.6094, 0.2465, 0.1052],
+          "rotation": 0
+        },
+        {
+          "index": 11,
+          "rect": [0.6186, 0.6094, 0.2465, 0.1052],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "contact sheet",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3791, 0.7725],
+          "scale": 0.7273,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "12 frames",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#737380",
+          "center": [0.3209, 0.8138],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "pick the good ones",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4651, 0.9131],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-rainbow-arch",
+      "name": "Rainbow arch",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "0599d64fde0dc002",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-rainbow-arch/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-rainbow-arch/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0224, 0.6148, 0.1581, 0.0622],
+          "rotation": 0.4712
+        },
+        {
+          "index": 1,
+          "rect": [0.1526, 0.4941, 0.1581, 0.0622],
+          "rotation": 0.2269
+        },
+        {
+          "index": 2,
+          "rect": [0.4209, 0.4378, 0.1581, 0.0622],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.6854, 0.4729, 0.1581, 0.0622],
+          "rotation": -0.2443
+        },
+        {
+          "index": 4,
+          "rect": [0.7982, 0.5739, 0.1581, 0.0622],
+          "rotation": -0.4712
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "rainbow days",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4651, 0.8466],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-pyramid",
+      "name": "Pyramid",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "889320e2b0cbc12a",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-pyramid/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-pyramid/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1376, 0.6809, 0.2186, 0.0966],
+          "rotation": 0.0873
+        },
+        {
+          "index": 1,
+          "rect": [0.3907, 0.676, 0.2186, 0.0966],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6428, 0.6706, 0.2186, 0.0966],
+          "rotation": -0.0873
+        },
+        {
+          "index": 3,
+          "rect": [0.2631, 0.5416, 0.2186, 0.0966],
+          "rotation": 0.0524
+        },
+        {
+          "index": 4,
+          "rect": [0.5179, 0.5355, 0.2186, 0.0966],
+          "rotation": -0.0524
+        },
+        {
+          "index": 5,
+          "rect": [0.3907, 0.4034, 0.2186, 0.0966],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "built on us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4651, 0.8895],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-staircase",
+      "name": "Staircase",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "f5bb8ad26a196ce3",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-staircase/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-staircase/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0442, 0.2859, 0.2233, 0.0987],
+          "rotation": 0.1222
+        },
+        {
+          "index": 1,
+          "rect": [0.2049, 0.3817, 0.2233, 0.0987],
+          "rotation": 0.0698
+        },
+        {
+          "index": 2,
+          "rect": [0.3652, 0.4774, 0.2233, 0.0987],
+          "rotation": 0.0175
+        },
+        {
+          "index": 3,
+          "rect": [0.5252, 0.573, 0.2233, 0.0987],
+          "rotation": -0.0349
+        },
+        {
+          "index": 4,
+          "rect": [0.6849, 0.6684, 0.2233, 0.0987],
+          "rotation": -0.0873
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "step by step",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4651, 0.8906],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-spiral",
+      "name": "Spiral",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "5260ec25847ad400",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spiral/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spiral/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.7884, 0.5429, 0.2047, 0.0891],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.6002, 0.6791, 0.1884, 0.0794],
+          "rotation": -0.1745
+        },
+        {
+          "index": 2,
+          "rect": [0.2821, 0.6589, 0.1721, 0.0708],
+          "rotation": -0.3491
+        },
+        {
+          "index": 3,
+          "rect": [0.1743, 0.5282, 0.1558, 0.0622],
+          "rotation": -0.5236
+        },
+        {
+          "index": 4,
+          "rect": [0.3372, 0.4292, 0.1395, 0.0526],
+          "rotation": -0.6981
+        },
+        {
+          "index": 5,
+          "rect": [0.564, 0.4436, 0.1233, 0.044],
+          "rotation": -0.8727
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "round and round",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4767, 0.8729],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-wreath",
+      "name": "Wreath",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "2e91d8fd45fb1ddc",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-wreath/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-wreath/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.3821, 0.3873, 0.1442, 0.0558],
+          "rotation": 0.4712
+        },
+        {
+          "index": 1,
+          "rect": [0.6752, 0.4312, 0.1442, 0.0558],
+          "rotation": 0.2269
+        },
+        {
+          "index": 2,
+          "rect": [0.8047, 0.5461, 0.1442, 0.0558],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.7118, 0.6583, 0.1442, 0.0558],
+          "rotation": -0.2443
+        },
+        {
+          "index": 4,
+          "rect": [0.4539, 0.697, 0.1442, 0.0558],
+          "rotation": -0.4712
+        },
+        {
+          "index": 5,
+          "rect": [0.1901, 0.6331, 0.1442, 0.0558],
+          "rotation": -0.7156
+        },
+        {
+          "index": 6,
+          "rect": [0.0777, 0.4972, 0.1442, 0.0558],
+          "rotation": -0.9425
+        },
+        {
+          "index": 7,
+          "rect": [0.1771, 0.3611, 0.1442, 0.0558],
+          "rotation": -1.1868
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "all year round",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8761],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.5179, 0.5592],
+          "scale": 0.5023,
+          "rotation": -0.1745,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-wave-layers",
+      "name": "Wave layers",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "a9dc8e620b39cde3",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-wave-layers/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-wave-layers/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0558, 0.3219, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3488, 0.3391, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6419, 0.3219, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.093, 0.4721, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.386, 0.4893, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.6791, 0.4721, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 6,
+          "rect": [0.0558, 0.6223, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 7,
+          "rect": [0.3488, 0.6395, 0.3023, 0.1288],
+          "rotation": 0
+        },
+        {
+          "index": 8,
+          "rect": [0.6419, 0.6223, 0.3023, 0.1288],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "waves",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.8492],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-photo-pile",
+      "name": "Photo pile",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "8d7c4a1e8bf8b1ee",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-photo-pile/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-photo-pile/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1156, 0.3333, 0.7209, 0.1824],
+          "rotation": 0.0698
+        },
+        {
+          "index": 1,
+          "rect": [0.1726, 0.3903, 0.7209, 0.1824],
+          "rotation": -0.0524
+        },
+        {
+          "index": 2,
+          "rect": [0.1092, 0.4821, 0.7209, 0.1824],
+          "rotation": 0.0349
+        },
+        {
+          "index": 3,
+          "rect": [0.1555, 0.5478, 0.7209, 0.1824],
+          "rotation": -0.0349
+        },
+        {
+          "index": 4,
+          "rect": [0.1023, 0.6309, 0.7209, 0.1824],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "the pile",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4651, 0.8895],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-diamond",
+      "name": "Diamond",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "285d749c35188aa7",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-diamond/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-diamond/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2066, 0.2618, 0.2791, 0.1288],
+          "rotation": -0.7854
+        },
+        {
+          "index": 1,
+          "rect": [0.6299, 0.2618, 0.2791, 0.1288],
+          "rotation": -0.7854
+        },
+        {
+          "index": 2,
+          "rect": [0.2066, 0.4571, 0.2791, 0.1288],
+          "rotation": -0.7854
+        },
+        {
+          "index": 3,
+          "rect": [0.6299, 0.4571, 0.2791, 0.1288],
+          "rotation": -0.7854
+        },
+        {
+          "index": 4,
+          "rect": [0.4183, 0.3594, 0.2791, 0.1288],
+          "rotation": -0.7854
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "cut like a gem",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8128],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-into-the-picture",
+      "name": "Into the picture",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "dd899bf890631b26",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-into-the-picture/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-into-the-picture/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.093, 0.2682, 0.814, 0.4292],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2186, 0.3455, 0.5628, 0.2661],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.3116, 0.4013, 0.3767, 0.1738],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.3953, 0.4421, 0.2093, 0.0966],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "deeper",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4419, 0.8584],
+          "scale": 1.0909,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-arch-window",
+      "name": "Arch window",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "cffd4bdaf65f7fae",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-arch-window/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-arch-window/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2209, 0.3412, 0.5581, 0.3541],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "through the arch",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.9147],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-film-negative",
+      "name": "Film negative",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "3bf7e23af6ce0459",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-negative/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-film-negative/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2442, 0.2897, 0.5116, 0.1609],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.2442, 0.5, 0.5116, 0.1609],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.2442, 0.7103, 0.5116, 0.1609],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "35 mm",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.3256, 0.9544],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-four-up",
+      "name": "Four up",
+      "category": "polaroid",
+      "tier": "free",
+      "checksum": "4742de3a8854380e",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-four-up/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-four-up/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0698, 0.3112, 0.4186, 0.1931],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.5116, 0.3112, 0.4186, 0.1931],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.0698, 0.515, 0.4186, 0.1931],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5116, 0.515, 0.4186, 0.1931],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "four of us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8036],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-triptych",
+      "name": "Triptych",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "a16c6750fb9a25d7",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-triptych/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-triptych/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0605, 0.3004, 0.2744, 0.3541],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3628, 0.3004, 0.2744, 0.3541],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6651, 0.3004, 0.2744, 0.3541],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "three frames",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5, 0.7698],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.8448, 0.8456],
+          "scale": 0.4605,
+          "rotation": -0.1396,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-stamp-sheet",
+      "name": "Stamp sheet",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "c32b2780b338a1a9",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stamp-sheet/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stamp-sheet/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1535, 0.2961, 0.2884, 0.1502],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.5581, 0.2961, 0.2884, 0.1502],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.1535, 0.4893, 0.2884, 0.1502],
+          "rotation": 0
+        },
+        {
+          "index": 3,
+          "rect": [0.5581, 0.4893, 0.2884, 0.1502],
+          "rotation": 0
+        },
+        {
+          "index": 4,
+          "rect": [0.1535, 0.6824, 0.2884, 0.1502],
+          "rotation": 0
+        },
+        {
+          "index": 5,
+          "rect": [0.5581, 0.6824, 0.2884, 0.1502],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "postage",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.9437],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-viewfinder",
+      "name": "Viewfinder",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "80581ded63a0d0c1",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-viewfinder/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-viewfinder/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.093, 0.2897, 0.814, 0.5579],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "REC 00:12",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4, 0.3208],
+          "scale": 0.5455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "press to keep",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.9126],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-inside-the-screen",
+      "name": "Inside the screen",
+      "category": "collage",
+      "tier": "pro",
+      "checksum": "d0c1fa6296727359",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-inside-the-screen/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-inside-the-screen/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.2884, 0.309, 0.4233, 0.3948],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "screen in screen",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5, 0.8117],
+          "scale": 0.9545,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-postcard",
+      "name": "Postcard",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "9fd8f4ead0887c1f",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-postcard/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-postcard/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1209, 0.3219, 0.414, 0.2897],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.6744, 0.324, 0.1442, 0.0794],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "to: us",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.7256, 0.5097],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "wish you were here",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5233, 0.9109],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-october",
+      "name": "October",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "06e4c3910cf5519f",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-october/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-october/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0, 0.2682, 1, 0.4185],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "october",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4512, 0.7436],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "27",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4302, 0.8385],
+          "scale": 0.4091,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-the-stack",
+      "name": "The stack",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "44ec9d68d20e0534",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-the-stack/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-the-stack/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.5215, 0.304, 0.4047, 0.2039],
+          "rotation": -0.1047
+        },
+        {
+          "index": 1,
+          "rect": [0.1134, 0.3598, 0.4047, 0.2039],
+          "rotation": 0.0698
+        },
+        {
+          "index": 2,
+          "rect": [0.2757, 0.5292, 0.4047, 0.2039],
+          "rotation": -0.0349
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "the stack",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.868],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-closer",
+      "name": "Closer",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "59279ce94e9bf6a3",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-closer/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-closer/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0581, 0.2682, 0.8837, 0.4292],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3814, 0.4163, 0.4047, 0.1867],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "closer",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.8712],
+          "scale": 1.0909,
+          "rotation": 0,
+          "order": 0
+        }
+      ]
+    },
+    {
+      "id": "tpl-stay-wild",
+      "name": "Stay wild",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "90a2fbab0cf43eea",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stay-wild/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-stay-wild/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0581, 0.309, 0.8837, 0.3219],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "stay wild",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5256, 0.7044],
+          "scale": 2.1818,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "a little longer",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4884, 0.8128],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-you-and-me",
+      "name": "You & me",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "dfd4bf442d7f2513",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-you-and-me/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-you-and-me/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0589, 0.4928, 0.3488, 0.2103],
+          "rotation": 0.1047
+        },
+        {
+          "index": 1,
+          "rect": [0.595, 0.476, 0.3488, 0.2103],
+          "rotation": -0.1047
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "&",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5907, 0.5386],
+          "scale": 5.2273,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "you & me",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.8214],
+          "scale": 1.2727,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-poem-card",
+      "name": "Poem card",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "c941aeca37b0c859",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-poem-card/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-poem-card/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.528, 0.5396, 0.2884, 0.1438],
+          "rotation": -0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "there is a soft",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4837, 0.331],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "kind of love",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4837, 0.3825],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "that feels like",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4837, 0.434],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "text",
+          "text": "coming home",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4837, 0.4855],
+          "scale": 0.8182,
+          "rotation": 0,
+          "order": 3
+        },
+        {
+          "kind": "text",
+          "text": "for you",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.3023, 0.6642],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-three-days",
+      "name": "Three days",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "76a629eb52d63a98",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-three-days/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-three-days/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.6304, 0.682, 0.2791, 0.1609],
+          "rotation": -0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "3",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4419, 0.5692],
+          "scale": 5.4545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "days until",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4605, 0.735],
+          "scale": 0.9091,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-quote",
+      "name": "Quote",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "c991f5a1007cca60",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-quote/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-quote/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.0581, 0.6223, 0.8837, 0.2575],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "we are made",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.3471],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "of small",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.4029],
+          "scale": 1,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "ordinary",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.4587],
+          "scale": 1,
+          "rotation": 0,
+          "order": 2
+        },
+        {
+          "kind": "text",
+          "text": "days like this",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.5145],
+          "scale": 1,
+          "rotation": 0,
+          "order": 3
+        },
+        {
+          "kind": "text",
+          "text": "— for you",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4419, 0.5692],
+          "scale": 0.5909,
+          "rotation": 0,
+          "order": 4
+        }
+      ]
+    },
+    {
+      "id": "tpl-two-initials",
+      "name": "Two initials",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "29b32179acffc375",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-two-initials/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-two-initials/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1286, 0.7347, 0.3256, 0.1395],
+          "rotation": 0.0698
+        },
+        {
+          "index": 1,
+          "rect": [0.5497, 0.7242, 0.3256, 0.1395],
+          "rotation": -0.0698
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "A & L",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5395, 0.5059],
+          "scale": 2.3636,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "12 · 09 · 21",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4791, 0.6196],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-since-2022",
+      "name": "Since 2022",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "732ca8c9bc584c05",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-since-2022/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-since-2022/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.5814, 0.7082, 0.3023, 0.1609],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "since",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4512, 0.3798],
+          "scale": 0.8636,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "2021",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5349, 0.4925],
+          "scale": 3,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "still here",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4605, 0.6389],
+          "scale": 0.7727,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-autumn-slowly",
+      "name": "Autumn, slowly",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "2f869d7a562f98c6",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-autumn-slowly/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-autumn-slowly/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1302, 0.4506, 0.7395, 0.2682],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "autumn, slowly",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5116, 0.802],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "one leaf at a time",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.493, 0.8557],
+          "scale": 0.6364,
+          "rotation": 0,
+          "order": 1
+        }
+      ]
+    },
+    {
+      "id": "tpl-first-snow",
+      "name": "First snow",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "caab3c37b987c3e5",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-first-snow/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-first-snow/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1294, 0.4346, 0.3581, 0.1803],
+          "rotation": 0.0873
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "first snow",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4884, 0.7994],
+          "scale": 1.0455,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.1834, 0.3431],
+          "scale": 0.6,
+          "rotation": 0.1745,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowflake.webp",
+          "center": [0.8278, 0.3483],
+          "scale": 0.4465,
+          "rotation": -0.2094,
+          "order": 2
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/snowman.webp",
+          "center": [0.7754, 0.7058],
+          "scale": 0.907,
+          "rotation": -0.1047,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "id": "tpl-bloom",
+      "name": "Bloom",
+      "category": "seasonal",
+      "tier": "pro",
+      "checksum": "94493453982f1822",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-bloom/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-bloom/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1302, 0.3219, 0.7395, 0.2682],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "bloom",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4977, 0.8407],
+          "scale": 1.5,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.2106, 0.7044],
+          "scale": 0.6977,
+          "rotation": 0.1396,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/daisy.webp",
+          "center": [0.7744, 0.7222],
+          "scale": 0.6,
+          "rotation": -0.2094,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-long-days",
+      "name": "Long days",
+      "category": "seasonal",
+      "tier": "pro",
+      "checksum": "0699a9f84a013df6",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-long-days/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-long-days/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1023, 0.4506, 0.4419, 0.2039],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.4884, 0.5043, 0.3488, 0.1609],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "long days",
+          "textStyle": "script",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4977, 0.7495],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "short nights",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4558, 0.8047],
+          "scale": 0.7273,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/sun.webp",
+          "center": [0.793, 0.3659],
+          "scale": 0.907,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-spooky",
+      "name": "Spooky",
+      "category": "seasonal",
+      "tier": "free",
+      "checksum": "b9a56fc82fd9c915",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spooky/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-spooky/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.7105, 0.6599, 0.2093, 0.118],
+          "rotation": -0.1047
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "spooky",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.5349, 0.5595],
+          "scale": 2.5,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "season",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#FFFFFF",
+          "center": [0.4977, 0.6368],
+          "scale": 1,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/moon.webp",
+          "center": [0.738, 0.3728],
+          "scale": 0.907,
+          "rotation": 0.1396,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-somewhere-new",
+      "name": "Somewhere new",
+      "category": "collage",
+      "tier": "free",
+      "checksum": "8d12e011f5d5d036",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-somewhere-new/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-somewhere-new/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.1744, 0.3112, 0.6512, 0.2468],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "somewhere new",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.7505],
+          "scale": 1,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "pack light",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.4465, 0.8036],
+          "scale": 0.6818,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "sticker",
+          "stickerRef": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/stickers/camera.webp",
+          "center": [0.8092, 0.63],
+          "scale": 0.6419,
+          "rotation": -0.1396,
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tpl-any-day",
+      "name": "Any day",
+      "category": "polaroid",
+      "tier": "pro",
+      "checksum": "8cab071da2919432",
+      "thumbnail": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-any-day/thumb.webp",
+      "preview": "",
+      "background": "https://wallpaper-data.nguyennam-kkb.workers.dev/image/templates/tpl-any-day/background.jpg",
+      "slots": [
+        {
+          "index": 0,
+          "rect": [0.093, 0.5579, 0.2605, 0.1609],
+          "rotation": 0
+        },
+        {
+          "index": 1,
+          "rect": [0.3721, 0.5579, 0.2605, 0.1609],
+          "rotation": 0
+        },
+        {
+          "index": 2,
+          "rect": [0.6512, 0.5579, 0.2605, 0.1609],
+          "rotation": 0
+        }
+      ],
+      "elements": [
+        {
+          "kind": "text",
+          "text": "any day,",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.3653],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 0
+        },
+        {
+          "kind": "text",
+          "text": "all days",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5116, 0.4469],
+          "scale": 1.4545,
+          "rotation": 0,
+          "order": 1
+        },
+        {
+          "kind": "text",
+          "text": "nothing special, everything",
+          "textStyle": "handwritten",
+          "textAlign": "left",
+          "textColor": "#0B0B0F",
+          "center": [0.5047, 0.7806],
+          "scale": 0.6364,
+          "rotation": 0,
+          "order": 2
+        }
+      ]
     }
   ]
 }
