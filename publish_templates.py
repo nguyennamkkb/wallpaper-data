@@ -85,6 +85,18 @@ def build_sticker(name: str) -> bytes:
     return encode(canvas, "WEBP", quality=90)
 
 
+PACK_STICKER = re.compile(r"st(\d\d)-(\d\d)")
+PACKS = {p["id"][3:5]: p["id"] for p in json.loads(Path("data/sticker.json").read_text())["packs"]}
+
+
+def sticker_url(name: str) -> str:
+    # "stPP-NN" = sticker NN of pack ST-PP, already online in image/st-PP-*/NN.webp
+    m = PACK_STICKER.fullmatch(name)
+    if m:
+        return f"{BASE_URL}/{PACKS[m.group(1)]}/{m.group(2)}.webp"
+    return f"{BASE_URL}/templates/stickers/{name}.webp"
+
+
 def build_content(draft: dict):
     slots = [{"index": i, "rect": [num(x) for x in s["rect"]], "rotation": num(s["rotation"])}
              for i, s in enumerate(draft["slots"])]
@@ -98,7 +110,7 @@ def build_content(draft: dict):
         })
     for s in draft["stickers"]:
         elements.append({
-            "kind": "sticker", "stickerRef": f"{BASE_URL}/templates/stickers/{s['name']}.webp",
+            "kind": "sticker", "stickerRef": sticker_url(s["name"]),
             "center": [num(x) for x in s["center"]], "scale": num(s["size"] * 3 / 430),
             "rotation": num(s["rotation"]),
         })
@@ -131,7 +143,8 @@ def main():
         slots, elements = build_content(drafts[n])
         if not slots and not elements:
             raise SystemExit(f"tpl {n}: no slots and no elements")
-        stickers |= {e["stickerRef"].rsplit("/", 1)[1][:-5] for e in elements if e["kind"] == "sticker"}
+        stickers |= {e["stickerRef"].rsplit("/", 1)[1][:-5] for e in elements
+                     if e["kind"] == "sticker" and "/templates/stickers/" in e["stickerRef"]}
         body = json.dumps({"slots": slots, "elements": elements}, ensure_ascii=False,
                           sort_keys=True, separators=(",", ":")).encode()
         checksum = hashlib.sha256(bg + thumb + body).hexdigest()[:16]

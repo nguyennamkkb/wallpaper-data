@@ -82,7 +82,11 @@ Template remote cho app iPhone: `data/template.json` + `image/templates/…` (UR
 Thêm template mới:
 1. Export từ Figma vào `out/template-figma/`: `background/tmp-bg-tpl-NN@3x.jpg` (1290×2796, không ảnh/sticker/chữ),
    `thumb/tmp-thumb-tpl-NN@2x.jpg` (860×1864, có ảnh mẫu), `sticker/sticker-<name>@4x.png`, và mục `NN` trong `figma-draft.json`.
-2. Thêm dòng `n, id, name, category, tier` vào `templates.config.json` (`category`: polaroid|collage|seasonal; `tier`: free|pro).
+   Export từ bản clone góc vuông (cornerRadius 0) để nền phủ kín 4 góc. Sticker lấy từ pack (`04 · Assets`) đặt tên
+   `sticker/stPP-NN` trong Figma: `stickerRef` trỏ thẳng `image/st-PP-<pack>/NN.webp` đã online, không cần file `sticker-…@4x.png`.
+   Chữ có ư/ơ/ủ/ẩ/ỉ dùng Pacifico (Caveat thiếu các glyph này).
+2. Thêm dòng `n, id, name, category, tier` vào `templates.config.json` (`category`: polaroid|collage|seasonal|couples|pets|
+   travel|foodie|nature|night-sky|retro|friends|minimal|coquette; `tier`: free|pro). Thể loại mới → thêm vào `CATEGORIES` của `check_templates.py`.
 3. `python3 publish_templates.py` (`--dry-run` để xem trước; chạy lại lần 2 phải báo "no changes").
    Sinh `image/templates/<id>/background.jpg` (q88 progressive), `thumb.webp` (q85), `image/templates/stickers/<name>.webp`
    (400×400 alpha, chỉ sticker được dùng) và `data/template.json`.

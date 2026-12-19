@@ -10,7 +10,9 @@ from PIL import Image
 BASE_URL = "https://wallpaper-data.nguyennam-kkb.workers.dev/image"
 IMG_ROOT = Path("image")
 JSON_PATH = Path("data/template.json")
-TIERS, CATEGORIES = {"free", "pro"}, {"polaroid", "collage", "seasonal"}
+TIERS = {"free", "pro"}
+CATEGORIES = {"polaroid", "collage", "seasonal", "couples", "pets", "travel", "foodie", "nature",
+              "night-sky", "retro", "friends", "minimal", "coquette"}
 
 
 def is_num(v):
